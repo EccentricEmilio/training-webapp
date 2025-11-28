@@ -1,7 +1,7 @@
 * {
-  margin-top: 0px;
-  margin-bottom: 0px;
-  /* box-sizing: border-box; */
+  smargin-top: 0px;
+  smargin-bottom: 0px;
+  box-sizing: border-box;
 }
 
 body {
@@ -14,21 +14,23 @@ body {
 }
 
 .calender-table {
-  width: 100%;
+  border-spacing: 10px;
 }
 
 .calender-week {
+}
+
+.calender-data {
+  width: 150px;
+  height: 150px;
   background-color: lightpink;
+  border: None;
+}
+
+.calender-data-div {
+  width: 100%;
+  height: 100%; 
+  padding: 5px 10px;
   
 }
 
-.calender-item {
-  display: flex;
-  background-color: lightblue;
-  sheight: 100px;
-  width: 10px;
-}
-
-.calender-item-date {
-  
-}
