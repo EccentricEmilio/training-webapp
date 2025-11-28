@@ -1,0 +1,34 @@
+* {
+  margin-top: 0px;
+  margin-bottom: 0px;
+  /* box-sizing: border-box; */
+}
+
+body {
+  margin: 0 10px;
+}
+
+.main {
+  width: 70%;
+  margin: 0 auto;
+}
+
+.calender-table {
+  width: 100%;
+}
+
+.calender-week {
+  background-color: lightpink;
+  
+}
+
+.calender-item {
+  display: flex;
+  background-color: lightblue;
+  sheight: 100px;
+  width: 10px;
+}
+
+.calender-item-date {
+  
+}
